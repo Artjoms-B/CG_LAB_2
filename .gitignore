@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# IDE
+.idea/
+
+# Build / distribution
+build/
+dist/
+*.spec
+*.exe
+*.zip
